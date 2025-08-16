@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="503.0" prefWidth="921.0" styleClass="BorderPane" xmlns="http://javafx.com/javafx/15.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.Departamentos">
+   <children>
+      <Pane prefHeight="57.0" prefWidth="921.0" style="-fx-background-color: #23272A;" AnchorPane.leftAnchor="1.0" AnchorPane.rightAnchor="1.0" AnchorPane.topAnchor="1.0">
+         <children>
+            <Label fx:id="lblHeader" layoutX="357.0" layoutY="20.0" style="-fx-text-fill: White;" text="Actualización de DEPARTAMENTOS" />
+         </children>
+      </Pane>
+      <SplitPane dividerPositions="0.559432933478735" layoutX="2.0" layoutY="59.0" prefHeight="416.0" prefWidth="919.0" AnchorPane.bottomAnchor="29.0" AnchorPane.leftAnchor="1.0" AnchorPane.rightAnchor="1.0" AnchorPane.topAnchor="58.0">
+        <items>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="624.0" prefWidth="539.0">
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <children>
+                  <TableView fx:id="tblDepartamento" prefHeight="200.0" prefWidth="200.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <columns>
+                      <TableColumn fx:id="colDepartamento" editable="false" prefWidth="357.0" text="Departamento" />
+                    </columns>
+                     <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                     </columnResizePolicy>
+                  </TableView>
+               </children>
+            </AnchorPane>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="624.0" prefWidth="371.0">
+               <children>
+                  <JFXTextField fx:id="txtBuscar" labelFloat="true" layoutX="14.0" layoutY="35.0" prefHeight="27.0" prefWidth="222.0" promptText="Buscar" />
+                  <JFXButton fx:id="btnCancelar" layoutX="13.0" layoutY="69.0" prefHeight="27.0" prefWidth="98.0" style="-fx-background-color: #3498DB; -fx-Text-Fill: White;" text="Cancelar" />
+                  <JFXButton fx:id="btnSalir" layoutX="116.0" layoutY="69.0" prefHeight="27.0" prefWidth="85.0" style="-fx-background-color: #3498DB; -fx-Text-Fill: White;" text="Salir" />
+                  <Pane layoutX="4.0" layoutY="113.0" prefHeight="259.0" prefWidth="390.0">
+                     <children>
+                        <JFXTextField fx:id="txtDepartamento" labelFloat="true" layoutX="11.0" layoutY="21.0" prefHeight="25.0" prefWidth="338.0" promptText="Ingrese el Departamento" />
+                     </children>
+                  </Pane>
+                  <JFXButton fx:id="btnImprimir" layoutX="289.0" layoutY="379.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" styleClass="btn-enviar" text="Imprimir" />
+                  <JFXButton fx:id="btnModificar" layoutX="198.0" layoutY="379.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" styleClass="btn-modificar" text="Modificar" />
+                  <JFXButton fx:id="btnBorrar" layoutX="106.0" layoutY="379.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" styleClass="btn-borrar" text="Borrar" />
+                  <JFXButton fx:id="btnInsertar" layoutX="14.0" layoutY="379.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" styleClass="btn-agregar" text="Insertar" />
+               </children>
+            </AnchorPane>
+        </items>
+      </SplitPane>
+      <HBox layoutX="2.0" layoutY="476.0" prefHeight="35.0" prefWidth="919.0" styleClass="footer-pane" AnchorPane.bottomAnchor="1.0" AnchorPane.leftAnchor="1.0" AnchorPane.rightAnchor="1.0" AnchorPane.topAnchor="475.0">
+         <children>
+            <Label text="© 2021 * Dignitas Software">
+               <font>
+                  <Font name="System Italic" size="11.0" />
+               </font>
+               <HBox.margin>
+                  <Insets top="4.0" />
+               </HBox.margin>
+            </Label>
+            <Label text="Ver. 1.0">
+               <font>
+                  <Font name="System Italic" size="11.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="745.0" top="4.0" />
+               </HBox.margin>
+            </Label>
+         </children></HBox>
+   </children>
+</AnchorPane>

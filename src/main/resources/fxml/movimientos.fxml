@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import com.jfoenix.controls.JFXDatePicker?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<BorderPane prefHeight="585.0" prefWidth="976.0" styleClass="BorderPane" xmlns="http://javafx.com/javafx/15.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.Movimientos">
+   <center>
+<VBox id="VBox" alignment="CENTER" spacing="5.0" BorderPane.alignment="CENTER">
+<children>
+<AnchorPane id="dark-blue2" minHeight="-1.0" minWidth="-1.0" VBox.vgrow="ALWAYS">
+<children>
+<VBox id="VBox" alignment="CENTER" spacing="5.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+<children>
+<HBox VBox.vgrow="ALWAYS">
+<children>
+<VBox prefHeight="534.0" prefWidth="1159.0" spacing="0.0" HBox.hgrow="ALWAYS">
+<children>
+<HBox prefHeight="66.0" prefWidth="969.0" spacing="50.0" VBox.vgrow="ALWAYS">
+<children>
+                                          <JFXDatePicker fx:id="dpFecha" prefHeight="29.0" prefWidth="159.0" promptText="Ingrese la Fecha">
+                                             <HBox.margin>
+                                                <Insets left="2.0" top="10.0" />
+                                             </HBox.margin>
+                                          </JFXDatePicker>
+                                          <JFXComboBox fx:id="cmbConcepto" labelFloat="true" prefHeight="30.0" prefWidth="345.0" promptText="Ingrese Concepto">
+                                             <HBox.margin>
+                                                <Insets top="10.0" />
+                                             </HBox.margin>
+                                          </JFXComboBox>
+                                          <JFXTextField fx:id="txtMonto" labelFloat="true" prefHeight="30.0" prefWidth="130.0" promptText="Monto">
+                                             <HBox.margin>
+                                                <Insets top="10.0" />
+                                             </HBox.margin>
+                                          </JFXTextField>
+</children>
+                                       <VBox.margin>
+                                          <Insets top="5.0" />
+                                       </VBox.margin>
+</HBox>
+<HBox layoutX="15.0" layoutY="10.0" prefHeight="61.0" prefWidth="969.0" spacing="25.0">
+                                       <padding>
+                                          <Insets top="2.0" />
+                                       </padding>
+                                       <children>
+                                          <JFXTextArea fx:id="txaObservaciones" labelFloat="true" promptText="Observaciones" />
+                                          <JFXButton fx:id="btnGrabarMovimiento" prefHeight="46.0" prefWidth="200.0" styleClass="btn-agregar" text="Grabar Movimiento">
+                                             <HBox.margin>
+                                                <Insets left="235.0" top="3.0" />
+                                             </HBox.margin>
+                                          </JFXButton>
+                                       </children>
+</HBox>
+<HBox id="HBox" fillHeight="false" maxHeight="-Infinity" prefHeight="281.0" prefWidth="969.0" spacing="0.0" VBox.vgrow="ALWAYS">
+<children>
+<TableView fx:id="tblMovimientos" maxHeight="-1.0" maxWidth="-1.0" prefHeight="285.0" prefWidth="965.0">
+<columns>
+<TableColumn fx:id="colFecha" editable="true" maxWidth="5000.0" minWidth="50.0" prefWidth="82.0" text="Fecha" />
+                                                <TableColumn fx:id="colConcepto" editable="true" maxWidth="5000.0" minWidth="50.0" prefWidth="281.0" text="Concepto" />
+<TableColumn fx:id="colMonto" editable="true" minWidth="23.0" prefWidth="110.0" text="Monto" />
+                                                <TableColumn fx:id="colTipoMovimiento" editable="true" minWidth="23.0" prefWidth="127.0" text="Tipo Movimiento" />
+                                                <TableColumn fx:id="colInfoAdicional" editable="true" minWidth="23.0" prefWidth="360.0" text="Info Adicional" />
+</columns>
+</TableView>
+</children>
+<padding>
+<Insets bottom="5.0" top="5.0" />
+</padding>
+</HBox>
+<HBox prefHeight="47.0" prefWidth="959.0">
+<padding>
+<Insets bottom="15.0" top="5.0" />
+</padding>
+                                       <children>
+                                          <JFXTextField fx:id="txtTotal" alignment="CENTER_RIGHT" editable="false" prefHeight="30.0" prefWidth="130.0" promptText="TOTAL">
+                                             <font>
+                                                <Font name="System Bold" size="14.0" />
+                                             </font></JFXTextField>
+                                       </children>
+</HBox>
+<HBox alignment="TOP_CENTER" prefHeight="46.0" prefWidth="985.0" spacing="5.0">
+<children>
+                                          <JFXButton fx:id="btnSalir" layoutX="377.0" layoutY="13.0" prefHeight="34.0" prefWidth="122.0" style="-fx-background-color: #005b4f; -fx-text-fill: Black;" text="Salir">
+                                             <HBox.margin>
+                                                <Insets left="450.0" top="3.0" />
+                                             </HBox.margin>
+                                          </JFXButton>
+                                          <JFXButton fx:id="btnImprimir" layoutX="515.0" layoutY="13.0" prefHeight="34.0" prefWidth="122.0" styleClass="btn-enviar" text="Imprimir">
+                                             <HBox.margin>
+                                                <Insets top="3.0" />
+                                             </HBox.margin>
+                                          </JFXButton>
+                                          <JFXButton fx:id="btnModificar" prefHeight="34.0" prefWidth="122.0" styleClass="btn-modificar" text="Modificar">
+                                             <HBox.margin>
+                                                <Insets top="3.0" />
+                                             </HBox.margin>
+                                          </JFXButton>
+                                          <JFXButton fx:id="btnBorrar" prefHeight="34.0" prefWidth="122.0" styleClass="btn-borrar" text="Borrar">
+                                             <HBox.margin>
+                                                <Insets top="3.0" />
+                                             </HBox.margin>
+                                          </JFXButton>
+</children>
+<padding>
+<Insets bottom="5.0" right="5.0" />
+</padding>
+                                       <VBox.margin>
+                                          <Insets />
+                                       </VBox.margin>
+</HBox>
+</children>
+<padding>
+<Insets left="5.0" />
+</padding>
+</VBox>
+</children>
+</HBox>
+</children>
+</VBox>
+</children>
+</AnchorPane>
+</children>
+</VBox>
+   </center>
+   <top>
+      <Pane prefHeight="55.0" prefWidth="1165.0" styleClass="hbox-header-vbox-center" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="394.0" layoutY="19.0" text="Ingreso de MOVIMIENTOS MENSUALES">
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblFecha" alignment="CENTER" layoutX="849.0" layoutY="1.0" prefHeight="20.0" prefWidth="119.0" text="01 Ago 2020" textAlignment="CENTER" textFill="WHITE" />
+            <Label fx:id="lblHora" alignment="CENTER" layoutX="846.0" layoutY="20.0" prefHeight="30.0" prefWidth="128.0" text="13:52" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label alignment="CENTER" layoutX="14.0" layoutY="5.0" prefHeight="20.0" prefWidth="119.0" text="MES EN CURSO" textAlignment="CENTER" textFill="WHITE" />
+            <Label fx:id="lblMes" alignment="CENTER" layoutX="6.0" layoutY="23.0" prefHeight="30.0" prefWidth="128.0" text="ENERO" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </top>
+   <bottom>
+      <Pane prefHeight="37.0" prefWidth="1165.0" styleClass="hbox-header-vbox-center" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="924.0" layoutY="11.0" text="Ver. 1.0">
+               <font>
+                  <Font name="System Italic" size="11.0" />
+               </font>
+            </Label>
+            <Label layoutX="3.0" layoutY="11.0" text="© 2021 * Dignitas Software">
+               <font>
+                  <Font name="System Italic" size="11.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </bottom>
+</BorderPane>
